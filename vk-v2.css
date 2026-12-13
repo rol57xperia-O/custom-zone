@@ -1,0 +1,33 @@
+html:root{--c-canvas:#0f151e;--c-accent:#96ceff;--c-ink:#fff}
+.cz-logo{width:50px;height:50px;border-radius:50%;object-fit:cover}
+.signature{display:flex;align-items:center;gap:12px}
+.gallery-link{font-size:14px;text-decoration:none;margin-right:12px}
+.gallery-link:hover{color:var(--c-accent)}
+.zoom{display:block;position:relative;width:100%;height:100%;border:0;padding:0;background:#131c28;color:white;cursor:zoom-in;overflow:hidden;font:inherit}
+.zoom img{width:100%;height:100%;object-fit:cover;display:block}
+.zoom span,dialog button{display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:#071526d9;color:white;border:1px solid #fff6;font:22px Arial}
+.zoom span{position:absolute;right:14px;top:14px}
+.zoom:hover span,dialog button:hover{background:#1269ae}
+.zoom:focus-visible{outline:3px solid #fff;outline-offset:-4px}
+.shot figcaption{pointer-events:none}
+.cz-gallery{display:grid;grid-template-columns:1.35fr .75fr 1.4fr;gap:16px}
+.cz-gallery figure,.facade{margin:0;min-width:0}
+.cz-gallery .zoom{height:clamp(210px,23vw,370px);border-radius:12px}
+.cz-gallery figcaption,.facade figcaption{margin-top:10px;font-size:14px;color:var(--c-ink-soft)}
+.s-contacts{display:grid;grid-template-columns:1.3fr 1fr;gap:22px 4vw}
+.facade{grid-row:span 2}
+.facade .zoom{height:auto;border-radius:10px}
+.facade img{aspect-ratio:4/3}
+.s-contacts>div{align-self:end}
+.s-contacts>div:last-child{align-self:start}
+dialog{background:#0e1723;color:white;padding:0;border:none;border-radius:14px;width:min(94vw,1150px);max-width:96vw;max-height:96dvh}
+dialog::backdrop{background:#020812ea}
+dialog img{width:100%;height:74dvh;object-fit:contain;display:block;background:#060a11}
+dialog form{position:absolute;top:10px;right:10px;margin:0}
+dialog div{display:flex;align-items:center;justify-content:space-between;padding:12px;gap:8px;text-align:center}
+dialog button{cursor:pointer;flex:none}
+dialog p{margin:0;font-size:14px}
+body:has(dialog[open]){overflow:hidden}
+@media(max-width:850px){.gallery-link{display:none}.cz-logo{height:42px;width:42px}.s-bar__brand{gap:7px}.cz-gallery{grid-template-columns:1fr 1fr;gap:20px 10px}.cz-gallery figure:last-child{grid-column:span 2}.cz-gallery .zoom{height:49vw}.cz-gallery figure:last-child .zoom{height:59vw}.s-contacts{grid-template-columns:1fr}.cz-gallery figcaption{font-size:13px}.s-foot{flex-wrap:wrap}.shot img{object-position:44% center}}
+@media(max-width:360px){.s-bar__brand{font-size:17px}.cz-logo{width:36px;height:36px}}
+@media(max-height:500px){dialog img{height:63dvh}}
